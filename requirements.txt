@@ -1,0 +1,15 @@
+# Core runtime
+pygame-ce>=2.5
+
+# Testing
+pytest>=8.0
+
+# Experiments and analysis (Phase 8)
+pandas>=2.1
+matplotlib>=3.8
+
+# Notebooks (Phases 4 and 5)
+jupyter>=1.0
+
+# Final project report generator
+python-docx>=1.1
